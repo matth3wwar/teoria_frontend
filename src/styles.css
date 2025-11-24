@@ -1,0 +1,53 @@
+:root{
+  --purple-900: #2b0b3a;
+  --purple-800: #3b0f4f;
+  --purple-700: #5a1778;
+  --purple-600: #7b2aa0;
+  --purple-500: #9b4ed1;
+  --muted: #6b6b7a;
+  --bg: #f7f5fb;
+  --card-bg: #ffffff;
+}
+
+*{box-sizing:border-box;font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;}
+
+body{margin:0;background:linear-gradient(180deg,var(--bg), #f1edfb);color:#222;}
+
+.app-header{
+  display:flex;align-items:center;justify-content:space-between;padding:16px 24px;background:linear-gradient(90deg,var(--purple-700),var(--purple-500));color:white;
+  box-shadow:0 4px 14px rgba(75,0,120,0.12);
+}
+.brand{font-weight:700;color:white;text-decoration:none;font-size:1.1rem;}
+.nav-link{color:rgba(255,255,255,0.9);margin-left:12px;text-decoration:none;}
+
+.app-main{padding:28px;min-height:70vh;max-width:1100px;margin:24px auto;}
+
+.card{background:var(--card-bg);border-radius:12px;padding:16px;box-shadow:0 6px 24px rgba(91,17,144,0.08);}
+.center-card{max-width:420px;margin:40px auto;padding:28px;text-align:left;}
+.card-title{margin:0 0 12px 0;color:var(--purple-900);}
+
+.form label{display:block;margin-top:8px;color:var(--muted);font-size:0.9rem;}
+.form input{width:100%;padding:10px;margin-top:6px;border-radius:8px;border:1px solid #ece6f6;background:#fff;}
+.btn-primary{background:linear-gradient(90deg,var(--purple-600),var(--purple-500));color:white;padding:8px 12px;border-radius:8px;border:none;cursor:pointer;}
+.btn-ghost{background:transparent;border:1px solid rgba(0,0,0,0.06);padding:8px 10px;border-radius:8px;color:var(--purple-700);text-decoration:none;}
+.btn-danger{background:#ff6b6b;color:white;padding:6px 10px;border-radius:8px;border:none;cursor:pointer;}
+.small{padding:6px 8px;font-size:0.85rem;}
+
+.table{width:100%;border-collapse:collapse;margin-top:12px;}
+.table th, .table td{padding:10px;border-bottom:1px solid #f0edf8;text-align:left;}
+.table th{color:var(--muted);font-size:0.9rem;}
+
+.card-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;}
+.card-body{padding-top:8px;}
+
+.form-row{display:flex;gap:8px;align-items:center;margin-top:12px;}
+.form-row input{flex:1;padding:8px;border-radius:8px;border:1px solid #efe6fb;}
+
+.student-list{list-style:none;padding:0;margin:0;}
+.student-item{display:flex;justify-content:space-between;padding:12px;border-radius:8px;margin-bottom:8px;background:linear-gradient(180deg,#fff,#fbf8ff);box-shadow:0 2px 8px rgba(88,20,140,0.04);}
+.note-values{text-align:right;}
+.big{font-size:1.4rem;color:var(--purple-700);font-weight:700;}
+.muted{color:var(--muted);font-size:0.9rem;}
+
+.app-footer{padding:16px;text-align:center;color:var(--muted);font-size:0.9rem;}
+.error{color:#b00020;margin-top:8px;}
